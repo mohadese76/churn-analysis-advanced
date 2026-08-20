@@ -1,0 +1,13 @@
+# Mac/Linux/Git Bash روی ویندوز:
+cat > .gitignore << 'EOF'
+venv/
+env/
+.venv/
+__pycache__/
+*.pyc
+WA_Fn-UseC_-Telco-Customer-Churn.csv
+*.csv
+*.pkl
+.DS_Store
+.vscode/
+EOF
